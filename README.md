@@ -50,17 +50,17 @@ The project was developed and tested using the Wokwi online electronics simulato
 
 ## Project Screenshots
 
-### Calculator Output
-![TactileCalc Result](images/tactilecalc-result.jpeg)
-
-### Operation Selection
-![Operation Selection](images/operation-selection.jpeg)
+### Initial Display
+![TactileCalc Initial Display](images/tactilecalc-idle.jpeg)
 
 ### Number Selection
 ![Number Selection](images/number-selection.jpeg)
 
-### Initial Display
-![TactileCalc Initial Display](images/tactilecalc-idle.jpeg)
+### Operation Selection
+![Operation Selection](images/operation-selection.jpeg)
+
+### Calculator Output
+![TactileCalc Result](images/tactilecalc-result.jpeg)
 
 ## Project Status
 
