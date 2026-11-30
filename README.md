@@ -62,6 +62,10 @@ The project was developed and tested using the Wokwi online electronics simulato
 ### Calculator Output
 ![TactileCalc Result](images/tactilecalc-result.jpeg)
 
+## Demo Video
+
+[Watch TactileCalc Demonstration](TactileCalc-Demo.mp4)
+
 ## Project Status
 
 Working simulation completed. Physical hardware implementation is not yet performed.
